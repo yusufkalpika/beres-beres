@@ -43,11 +43,13 @@ a.chip{touch-action:manipulation;pointer-events:auto}
 #toast{position:fixed;left:50%;bottom:70px;transform:translate(-50%,10px);z-index:20;background:var(--bg);border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-weight:700;opacity:0;transition:opacity .25s,transform .25s;pointer-events:none;white-space:nowrap}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 
-#card{position:fixed;left:50%;top:78px;z-index:15;display:flex;gap:10px;align-items:center;padding:8px 18px 8px 12px;border-radius:22px;background:rgba(255,250,235,.96);color:#2b2416;box-shadow:0 8px 24px rgba(0,0,0,.25);border:3px solid var(--accent);transform:translate(-50%,-180%);opacity:0;transition:transform .4s cubic-bezier(.2,1.4,.4,1),opacity .25s;pointer-events:none;max-width:calc(100vw - 24px)}
-#card.show{transform:translate(-50%,0);opacity:1}
-#card .ce{font-size:42px;line-height:1}
-#card b{display:block;font-size:22px;font-weight:800;line-height:1.1}
-#card span{font-size:14px;font-weight:700;color:#8a6a1c}
+#card{position:fixed;right:184px;top:12px;z-index:15;display:flex;gap:8px;align-items:center;height:48px;padding:0 14px 0 8px;border-radius:16px;background:rgba(255,250,235,.96);color:#2b2416;box-shadow:0 4px 14px rgba(0,0,0,.22);border:2px solid var(--accent);transform:translateY(-160%);opacity:0;transition:transform .35s cubic-bezier(.2,1.4,.4,1),opacity .25s;pointer-events:none;max-width:min(280px,calc(100vw - 430px));box-sizing:border-box}
+#card.show{transform:translateY(0);opacity:1}
+#card .ce{font-size:26px;line-height:1;flex:none}
+#card .ct{min-width:0}
+#card b{display:block;font-size:15px;font-weight:800;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#card span{display:block;font-size:12px;font-weight:700;color:#8a6a1c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-aspect-ratio:1/1){#card{top:62px;right:8px;height:42px;max-width:62vw;padding:0 12px 0 6px}#card .ce{font-size:22px}#card b{font-size:14px}#card span{font-size:11px}}
 
 #done,#start{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:rgba(6,10,22,.45);padding:16px}
 #done[hidden]{display:none}
@@ -72,6 +74,5 @@ a.chip{touch-action:manipulation;pointer-events:auto}
   .chip{min-width:44px;height:44px;font-size:18px}
   #topbar{gap:6px}
   #stars i{font-size:20px}
-  #card{top:70px}
 }
-@media (max-height:440px){#card{top:66px}#stars{bottom:6px}}
+@media (max-height:440px){#stars{bottom:6px}}
