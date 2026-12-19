@@ -21,7 +21,7 @@
   <div class="pbox"><div class="phead"><h2>🏠 Pilih tempat</h2><button id="placesClose" class="px" type="button" aria-label="Tutup">✕</button></div><div id="placeGrid"></div></div>
 </div>
 <div id="topbar">
-  <a class="chip" href="https://yusufkalpika.github.io/" title="Kembali ke daftar game">🏠</a>
+  <a class="chip" href="/" title="Kembali ke daftar game">🏠</a>
   <button id="btnMute" class="chip" title="Suara (M)">🔊</button>
   <button id="btnMusic" class="chip" title="Musik">🎵</button>
 </div>
@@ -53,6 +53,7 @@
 <script>
 window.addEventListener('error',function(e){if(!e.filename||e.filename.indexOf('app.js')<0)return;var l=document.getElementById('loading');if(l){l.classList.remove('hide');l.style.pointerEvents='auto';l.innerHTML='Gagal memuat game.<br><small>'+(e.message||'error')+'<br>Pastikan browser mendukung WebGL.</small>';}});
 </script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
+<script>if('serviceWorker'in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});</script>
 </body>
 </html>
