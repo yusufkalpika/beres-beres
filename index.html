@@ -6,10 +6,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>Ayo Beres-Beres! — Rapikan Rumah 3D</title>
 <meta name="description" content="Rumahnya berantakan! 13 tempat berantakan: kamar, dapur, kamar mandi, garasi, taman, kelas, pantai, dan lainnya. Ketuk benda lalu taruh di tempatnya. Game 3D untuk anak.">
+<link rel="canonical" href="https://main.tumbuhtahu.com/beres-beres/">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:title" content="Ayo Beres-Beres! — Rapikan Rumah 3D">
+<meta property="og:description" content="Rumahnya berantakan! 13 tempat berantakan: kamar, dapur, kamar mandi, garasi, taman, kelas, pantai, dan lainnya. Ketuk benda lalu taruh di tempatnya. Game 3D untuk anak.">
+<meta property="og:image" content="https://main.tumbuhtahu.com/icons/bagikan.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff8fab'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle'%3E%F0%9F%A7%B8%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/core/font/nunito.css?v=1">
 <link rel="stylesheet" href="style.css?v=4">
 <script>(function(){function go(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||!/^https?:/.test(a.href))return;e.preventDefault();e.stopPropagation();if(go.d)return;go.d=1;window.requestAnimationFrame=function(){return 0};try{document.body.style.opacity='.35'}catch(_){}setTimeout(function(){location.assign(a.href)},20)}document.addEventListener('click',go,true);document.addEventListener('touchend',function(e){if(e.target.closest&&e.target.closest('a.chip'))go(e)},{capture:true,passive:false})})();</script>
 </head>
@@ -54,9 +57,9 @@
 <script>
 window.addEventListener('error',function(e){if(!e.filename||e.filename.indexOf('app.js')<0)return;var l=document.getElementById('loading');if(l){l.classList.remove('hide');l.style.pointerEvents='auto';l.innerHTML='Gagal memuat game.<br><small>'+(e.message||'error')+'<br>Pastikan browser mendukung WebGL.</small>';}});
 </script>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 <script src="/core/config.js"></script>
-<script src="/core/tumbuhtahu-core.js?v=1.4.2"></script>
+<script src="/core/tumbuhtahu-core.js?v=1.5.0"></script>
 <script src="/core/eco-lite.js?v=1" data-game="beres" data-reward="tempat_rapi"></script>
 <script>if('serviceWorker'in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});</script>
 </body>
