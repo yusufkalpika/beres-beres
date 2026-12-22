@@ -78,10 +78,5 @@ a.chip{touch-action:manipulation;pointer-events:auto}
 @media (max-height:440px){#stars{bottom:6px}}
 
 /* ===== Tampilan HP (15 Des): panel, peta & tombol diperkecil ===== */
-@media (orientation:landscape) and (max-height:500px){
-  body>:where(*:not(canvas):not(#c):not(#loading):not(#touchUI):not(script):not(style)){zoom:.62}
-}
-@media (orientation:portrait) and (max-width:520px){
-  body>:where(*:not(canvas):not(#c):not(#loading):not(#touchUI):not(script):not(style)){zoom:.8}
-  body>#topbar{zoom:.72}
-}
+
+
